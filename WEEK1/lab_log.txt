@@ -1,0 +1,119 @@
+Wed Jul 22 09:04:38 EDT 2026
+    1  root
+    2  sudo apt install
+    3  ipconfig
+    4  ifconfig
+    5  help
+    6  -help
+    7  sudo apt install johnny
+    8  root
+    9  kali root
+   10  root
+   11  kali root
+   12  sudo apt install johnny
+   13  sudo apt-apdate
+   14  sudo apt apdate
+   15  apt apdate
+   16  apt update
+   17  crunch <8> <20> [mixalpha-numeric-all-space]
+   18  pwd
+   19  cd Desktop
+   20  crunch <8> <20> [mixalpha-numeric-all-space]
+   21  clear
+   22  crunch 8 20 -f /home/kali/Desktop/ mixalpha-numeric-all-space >password.txt
+   23  crunch 8 20 -f /home/kali/Desktop/password.txt mixalpha-numeric-all-space
+   24  crunch 8 20 -f /home/kali/Desktop/soc.lst mixalpha-numeric-all-space >password.txt\n 
+   25  jhon -h
+   26  man crunch
+   27  crunch 10 10 -t 056%%%%%%% -0 oredo-number-056.txt
+   28  ]
+   29  cd Desktop
+   30  crunch 10 10 -t 056%%%%%% -o oredo-phone-056.txt
+   31  crunch 10 10 -t 056%%%%%%% -o oredo-phone-056.txt
+   32  crunch 10 10 -t 059%%%%%%% -o jawal-phone-059.txt
+   33  cd Desktop
+   34  -h
+   35  -help
+   36  openvpn /home/kali/Downloads/hamza0.7.ovpn
+   37  sudo su
+   38  openvpn /home/kali/Downloads/hamza0.7(1).ovpn
+   39  openvpn /home/kali/Downloads/hamza0.7(2).ovpn
+   40  ipconfig
+   41  sudo 
+   42  sudo su
+   43  wpscan --url http://blog.thmm/
+   44  wpscan --url https://www.youtube.com/
+   45  wpscan --url https://wordpress.com/
+   46  wpscan --url https://wordpress.com/log-in/ -U admin -P /home/kali/Desktop/Wordpresshalib.txt 
+   47  wpscan --url https://wordpress.com -U admin -P /home/kali/Desktop/Wordpresshalib.txt 
+   48  sudo su
+   49  crunch 8 8 -f /usr/share/crunch/charset.lst mixalpha-numeric-symbol14 -o social.txt
+   50  ifconfig
+   51  cd Downloads
+   52  ls
+   53  sudo su
+   54  sudo systemctl stop openvpn
+   55  sudo systemctl disable openvpn
+   56  disable openvpn
+   57  ps aux 
+   58  sudo apt update
+   59  sudo apt updrade
+   60  sudo apt upgrad
+   61  sudo apt upgrade
+   62  -help
+   63  sudo apt upgrade
+   64  --configure
+   65  sudo apt upgdrade
+   66  sudo apt upgrade
+   67  sudo apt update
+   68  sudo apt upgrade
+   69  sudo apt --fix-broken install
+   70  sudo apt install --fix-broken
+   71  sudo apt reinstall
+   72  sudo apt install -y torbrowser-luncher
+   73  ls
+   74  cd Downloads
+   75  ls
+   76  tar -xvf tor-browser-linux-x86_64-14.0.7.tar.xz
+   77  sudo mv tor-browser /opt/tor-browser
+   78  cd
+   79  cd /opt/tor-browser
+   80  ./start-tor-browser.desktop
+   81  ifconfig
+   82  ping 192.168.146.129
+   83  nmap 192.168.146.129
+   84  ssh 192.168.146.129
+   85  ls
+   86  sudo rm test11.sh
+   87  ls
+   88  sudo rm testgeo.sh
+   89  ls
+   90  cat hamza_saber.txt
+   91  ls
+   92  cd Documents
+   93  ls
+   94  cat crun
+   95  cd crun
+   96  ls
+   97  cd ..
+   98  ls
+   99  mkdir recon
+  100  ls
+  101  mkdir scans
+  102  mkdir reports
+  103  ls
+  104  mkdir evidence
+  105  ls
+  106  chmod 700 reports
+  107  ls
+  108  ls -l
+  109  ps
+  110  sleep 100 &
+  111  ps
+  112  kill PID
+  113  ps
+  114  kill 3064
+  115  ps
+  116  date > lab_log.txt
+  117  ls
+  118  history

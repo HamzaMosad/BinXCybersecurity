@@ -1,0 +1,17 @@
+2026-07-22 09:00 - Lab Initial Setup
+pwd
+ip a
+sudo apt update
+
+2026-07-22 09:15 - Directory & Permission Setup
+mkdir -p reports
+chmod 700 reports
+
+2026-07-22 09:30 - Bash Scripting & Automation
+chmod +x lab_health.sh
+crontab -e
+
+2026-07-22 10:00 - Networking & Wireshark Capture
+sudo ip addr add 192.168.56.50/24 dev eth0
+sudo wireshark
+nslookup test.local 192.168.56.1

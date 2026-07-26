@@ -1,0 +1,117 @@
+Wed Jul 22 11:00:01 EDT 2026
+PING 192.168.146.129 (192.168.146.129) 56(84) bytes of data.
+64 bytes from 192.168.146.129: icmp_seq=1 ttl=64 time=0.368 ms
+64 bytes from 192.168.146.129: icmp_seq=2 ttl=64 time=0.678 ms
+64 bytes from 192.168.146.129: icmp_seq=3 ttl=64 time=0.313 ms
+64 bytes from 192.168.146.129: icmp_seq=4 ttl=64 time=0.397 ms
+
+--- 192.168.146.129 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3046ms
+rtt min/avg/max/mdev = 0.313/0.439/0.678/0.141 ms
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.1G     0  3.1G   0% /dev
+tmpfs           640M  1.2M  639M   1% /run
+/dev/sda1        99G   30G   65G  32% /
+tmpfs           3.2G  4.0K  3.2G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.2G  8.0K  3.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           640M  116K  640M   1% /run/user/1000
+Netid State Recv-Q Send-Q        Local Address:Port     Peer Address:Port
+udp   ESTAB 0      0      192.168.146.128%eth0:68    192.168.146.254:67
+udp   ESTAB 0      0           192.168.146.128:42726   192.168.146.1:53
+_________________________________________________________________
+Wed Jul 22 12:00:01 EDT 2026
+PING 192.168.146.129 (192.168.146.129) 56(84) bytes of data.
+64 bytes from 192.168.146.129: icmp_seq=1 ttl=64 time=7.97 ms
+64 bytes from 192.168.146.129: icmp_seq=2 ttl=64 time=0.609 ms
+64 bytes from 192.168.146.129: icmp_seq=3 ttl=64 time=0.385 ms
+64 bytes from 192.168.146.129: icmp_seq=4 ttl=64 time=0.951 ms
+
+--- 192.168.146.129 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3055ms
+rtt min/avg/max/mdev = 0.385/2.477/7.966/3.175 ms
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.1G     0  3.1G   0% /dev
+tmpfs           640M  1.2M  639M   1% /run
+/dev/sda1        99G   30G   65G  31% /
+tmpfs           3.2G  4.0K  3.2G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.2G   28K  3.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           640M  112K  640M   1% /run/user/1000
+Netid State  Recv-Q Send-Q        Local Address:Port     Peer Address:Port
+udp   ESTAB  0      0           192.168.146.128:51355   192.168.146.1:53
+udp   UNCONN 0      0                   0.0.0.0:68            0.0.0.0:*
+udp   ESTAB  0      0      192.168.146.128%eth0:68    192.168.146.254:67
+_________________________________________________________________
+Thu Jul 23 08:00:01 EDT 2026
+PING 192.168.146.129 (192.168.146.129) 56(84) bytes of data.
+From 192.168.146.128 icmp_seq=1 Destination Host Unreachable
+From 192.168.146.128 icmp_seq=2 Destination Host Unreachable
+From 192.168.146.128 icmp_seq=3 Destination Host Unreachable
+From 192.168.146.128 icmp_seq=4 Destination Host Unreachable
+
+--- 192.168.146.129 ping statistics ---
+4 packets transmitted, 0 received, +4 errors, 100% packet loss, time 3057ms
+pipe 3
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.1G     0  3.1G   0% /dev
+tmpfs           640M  1.2M  639M   1% /run
+/dev/sda1        99G   30G   65G  32% /
+tmpfs           3.2G  4.0K  3.2G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.2G  8.0K  3.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           640M  108K  640M   1% /run/user/1000
+Netid State Recv-Q Send-Q        Local Address:Port     Peer Address:Port
+udp   ESTAB 0      0           192.168.146.128:43746   192.168.146.1:53
+udp   ESTAB 0      0      192.168.146.128%eth0:68    192.168.146.254:67
+_________________________________________________________________
+Sat Jul 25 12:00:01 EDT 2026
+PING 192.168.146.129 (192.168.146.129) 56(84) bytes of data.
+64 bytes from 192.168.146.129: icmp_seq=1 ttl=64 time=0.322 ms
+64 bytes from 192.168.146.129: icmp_seq=2 ttl=64 time=1.01 ms
+64 bytes from 192.168.146.129: icmp_seq=3 ttl=64 time=0.441 ms
+64 bytes from 192.168.146.129: icmp_seq=4 ttl=64 time=0.387 ms
+
+--- 192.168.146.129 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3038ms
+rtt min/avg/max/mdev = 0.322/0.539/1.006/0.272 ms
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.1G     0  3.1G   0% /dev
+tmpfs           640M  1.2M  639M   1% /run
+/dev/sda1        99G   30G   65G  32% /
+tmpfs           3.2G  4.0K  3.2G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.2G  8.0K  3.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           640M  112K  640M   1% /run/user/1000
+Netid State Recv-Q Send-Q        Local Address:Port     Peer Address:Port
+udp   ESTAB 0      0           192.168.146.128:40440   192.168.146.1:53
+udp   ESTAB 0      0      192.168.146.128%eth0:68    192.168.146.254:67
+_________________________________________________________________
+Sat Jul 25 17:00:01 EDT 2026
+PING 192.168.146.129 (192.168.146.129) 56(84) bytes of data.
+From 192.168.146.128 icmp_seq=1 Destination Host Unreachable
+From 192.168.146.128 icmp_seq=2 Destination Host Unreachable
+From 192.168.146.128 icmp_seq=3 Destination Host Unreachable
+From 192.168.146.128 icmp_seq=4 Destination Host Unreachable
+
+--- 192.168.146.129 ping statistics ---
+4 packets transmitted, 0 received, +4 errors, 100% packet loss, time 3070ms
+pipe 3
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.1G     0  3.1G   0% /dev
+tmpfs           640M  1.2M  639M   1% /run
+/dev/sda1        99G   30G   65G  32% /
+tmpfs           3.2G  4.0K  3.2G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.2G  8.0K  3.2G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           640M  108K  640M   1% /run/user/1000
+Netid State Recv-Q Send-Q        Local Address:Port     Peer Address:Port
+udp   ESTAB 0      0      192.168.146.128%eth0:68    192.168.146.254:67
+udp   ESTAB 0      0           192.168.146.128:45473   192.168.146.1:53
+udp   ESTAB 0      0           192.168.146.128:35278   192.168.146.1:53
+_________________________________________________________________
