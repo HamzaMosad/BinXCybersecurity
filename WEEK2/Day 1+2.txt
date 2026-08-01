@@ -1,0 +1,37 @@
+Day 1 :
+Whois: hackthebox.com
+Registrant: On behalf of hackthebox.com OWNER (c/o whoisproxy.com)
+Registrar: Amazon Registrar, Inc
+Registration Date: 2010-03-18 / 2027-03-18
+Name Servers:
+CODY.NS.CLOUDFLARE.COM
+JILL.NS.CLOUDFLARE.COM
+-----------
+DNS by nslookup:
+A: 109.176.239.70, 109.176.239.69
+NS: jill.ns.cloudflare.com, cody.ns.cloudflare.com
+MX: aspmx.l.google.com
+------------
+AXFR: used dig axfr @cody.ns.cloudflare.com hackthebox.com
+*Transfer failed
+*Secure DNS Configuration
+--------------------------------------------------------------------------------
+Day 2 :
+
+Google Dorking :
+site:hackthebox.com filetype:pdf
+site:hackthebox.com inurl:login
+site:hackthebox.com intitle:"index of"
+site:hackthebox.com intext:"password" | intext:"username"
+site:hackthebox.com filetype:log | filetype:env
+site:hackthebox.com inurl:admin
+-----------
+TheHarvester :
+used theHarvester -d hackthebox.com -b duckduckgo
+[*] Target: hackthebox
+[*] Searching Duckduckgo. 
+[*] No IPs found.
+[*] No emails found.
+[*] No people found.
+[*] No hosts found.
+

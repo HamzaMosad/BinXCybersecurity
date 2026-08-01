@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Sat Aug  1 17:43:46 2026 as: /usr/lib/nmap/nmap -A -T4 -oA scans/comprehensive_scan hackthebox.com
+Host: 109.176.239.70 ()	Status: Up
+Host: 109.176.239.70 ()	Ports: 80/open/tcp//http//Cloudflare http proxy/, 443/open/tcp//ssl|http//Cloudflare http proxy/, 8080/open/tcp//http//Cloudflare http proxy/, 8443/open/tcp//ssl|http//Cloudflare http proxy/	Ignored State: filtered (996)	OS: Actiontec MI424WR-GEN3I WAP	Seq Index: 257	IP ID Seq: Incrementing by 2
+# Nmap done at Sat Aug  1 17:45:06 2026 -- 1 IP address (1 host up) scanned in 80.50 seconds

@@ -1,0 +1,29 @@
+# Nmap 7.99 scan initiated Sat Aug  1 17:35:56 2026 as: /usr/lib/nmap/nmap -sV --script vuln -oN scans/vuln_scan.txt hackthebox.com
+Nmap scan report for hackthebox.com (109.176.239.70)
+Host is up (0.036s latency).
+Other addresses for hackthebox.com (not scanned): 109.176.239.69
+Not shown: 996 filtered tcp ports (no-response)
+PORT     STATE SERVICE  VERSION
+80/tcp   open  http     Cloudflare http proxy
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-server-header: cloudflare
+443/tcp  open  ssl/http Cloudflare http proxy
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-server-header: cloudflare
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+8080/tcp open  http     Cloudflare http proxy
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-server-header: cloudflare
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+8443/tcp open  ssl/http Cloudflare http proxy
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-server-header: cloudflare
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Aug  1 17:43:33 2026 -- 1 IP address (1 host up) scanned in 457.35 seconds
